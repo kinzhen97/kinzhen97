@@ -25,19 +25,11 @@ Currently contracting at **Mercedes-Benz Malaysia** — building enterprise web 
 - AWS Certified Developer Associate
 - Security Purple Belt @ Mercedes-Benz
 - Security Champions @ Mercedes-Benz
-    - Agile Scrum Developer Certified Practitioner
+- Agile Scrum Developer Certified Practitioner
      
-      ---
+---
 
-      ## GitHub Stats
+## Connect
 
-      <img src="https://github-readme-stats.vercel.app/api?username=kinzhen97&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" />
-
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kinzhen97&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-
-      ---
-
-      ## Connect
-
-      [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/tan-kin-zhen-087508173)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/tan-kin-zhen-087508173)
       
