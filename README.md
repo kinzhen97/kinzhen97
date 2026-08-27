@@ -23,8 +23,8 @@ Currently contracting at **Mercedes-Benz Malaysia** — building enterprise web 
 ## Certifications
 
 - AWS Certified Developer Associate
-- Security Purple Belt — Mercedes-Benz
-- Security Champions — Mercedes-Benz
+- Security Purple Belt @ Mercedes-Benz
+- Security Champions @ Mercedes-Benz
     - Agile Scrum Developer Certified Practitioner
      
       ---
