@@ -4,6 +4,8 @@ Full Stack Developer with 7 years of experience based in Kuala Lumpur, Malaysia.
 
 Currently contracting at **Mercedes-Benz Malaysia** — building enterprise web applications and holding **Security Champions** and **Purple Belt** certifications.
 
+Brief resume about myself 👇
+https://kinzhen97.github.io/about-me/
 ---
 
 ## Tech Stack
